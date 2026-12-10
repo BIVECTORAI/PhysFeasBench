@@ -1,0 +1,54 @@
+{
+  "status": "IP_FIREWALL_CLEAN",
+  "rules": 23,
+  "positive_controls_passed": 23,
+  "short_identifier_boundary_controls_passed": 6,
+  "keyword_matches": 0,
+  "files_scanned_including_audit": 6,
+  "file_results": [
+    {
+      "file": "EXPECTED_RECEIPT.json",
+      "bytes": 11205,
+      "sha256": "d22bca17b24df699567dd01c570796f6c090339cff0d7abb0302717cbc40d01b",
+      "matches": 0,
+      "views_scanned": 2
+    },
+    {
+      "file": "LICENSE",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "matches": 0,
+      "views_scanned": 2
+    },
+    {
+      "file": "README.md",
+      "bytes": 4077,
+      "sha256": "0a6def8316bad9ab507afc925ece712c3dbeb741e5f40194d60fa38d9a7e1b6b",
+      "matches": 0,
+      "views_scanned": 2
+    },
+    {
+      "file": "RUN_PFB_WEDGE_V1.py",
+      "bytes": 21854,
+      "sha256": "8024e5bf8a9ac80ac05cc34cf36fb887d06e82b62e857fc482bd284ddf7ebedc",
+      "matches": 0,
+      "views_scanned": 2
+    },
+    {
+      "file": "SHA256SUMS.txt",
+      "bytes": 324,
+      "sha256": "b48e538ba7e5af5ad7d0697a152f1868adea50b037ed29dedc9d487455404cba",
+      "matches": 0,
+      "views_scanned": 2
+    }
+  ],
+  "coverage": "All member names, normalized complete UTF-8 text, HTML markup and visible text, PDF text via two extractors, metadata and annotations. Audit record and final ZIP rescanned. Rule vocabulary omitted.",
+  "limitations": "Lexical screening only, not semantic or legal clearance; no independent patent claim comparison. No public upload or external distribution performed.",
+  "emails_sent": 0,
+  "cost_usd": 0,
+  "runner_original_byte_match": true,
+  "expected_receipt_original_byte_match": true,
+  "license": "Apache-2.0",
+  "public_push": "NOT_RUN",
+  "benchmark_reexecution": "NOT_RUN_UNCHANGED_RUNNER"
+}
